@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Curriculo - Eduardo Felisberto</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR 
+<nav>
+<ul>
+<li><a href="#sobre">Sobre</a></li>
+<li><a href="#servicos">Serviços</a></li>
+<li><a href="#habilidades">Habilidades</a></li>
+<li><a href="#contato">Contato</a></li>
+</ul>
+</nav>
+-->
+<!-- HEADER -->
+<header>
+<h1>Eduardo Felisberto</h1>
+<p>Estudante de ADS • TI • Desenvolvimento Web</p>
+</header>
+
+<div class="container">
+
+<!-- SOBRE MIM -->
+<section id="sobre">
+<h2 class="section-title">Sobre mim</h2>
+<div class="card">
+<p>Olá! Sou Eduardo, estudante de Análise e Desenvolvimento de Sistemas e apaixonado por tecnologia. Tenho experiência com suporte técnico, desenvolvimento web e ferramentas de análise. Estou sempre aprendendo e buscando evoluir na área da programação e tecnologia.</p>
+</div>
+</section>
+
+<!-- FORMAÇÃO ACADÊMICA-->
+<section id="FORMAÇÃO">
+<h2 class="section-title">FORMAÇÃO ACADÊMICA</h2>
+<div class="card">
+<div class="card"><h3>Análise de desenvolvimento de sistema (Cursando) </h3><p>FACULDADE CRUZEIRO DO SUL</p></div>
+<div class="card"><h3>3° ano do Ensino Médio/ NOVOTEC - Completo </h3><p>E. E. João Ramalho</p></div>
+
+</div>
+</section>
+
+<!-- CURSOS -->
+<section id="Cursos">
+<h2 class="section-title">Cursos</h2>
+<div class="card-grid">
+<div class="card"><h4>Auxiliar De Informática Para Internet e Auxiliar Em Design De Websites </h4><p>Sequencial/NOVOTEC - 600 Horas</p></div>
+<div class="card"><h4>Introdução à Ciência de Dados 3.0 -</h4><p>DATA SCIENCE ACADEMY - 12 Horas</p></div>
+<div class="card"><h4>Fundamentos de Inteligência Artificial</h4><p>DATA SCIENCE ACADEMY - 12 Horas</p></div>
+<div class="card"><h4>Fundamentos de Linguagem Python para Análise de Dados e Data Science - Nível Intermediário</h4><p>DATA SCIENCE ACADEMY - 72 Horas</p></div>
+<div class="card"><h4>Microsoft Power BI Para Business Intelligence e Data Science </h4><p>DATA SCIENCE ACADEMY - 72 Horas</p></div>
+<div class="card"><h4>Fundamentos de Engenharia de Dados </h4><p>DATA SCIENCE ACADEMY - 24 Horas</p></div>
+<div class="card"><h4>Fundamentos de Data Science e Inteligência Artificial </h4><p>DATA SCIENCE ACADEMY - 24 Horas</p></div>
+<div class="card"><h4>Técnico eletroeletrônica </h4><p>ETEC Lauro Gomes - 1200 Horas</p></div>
+<div class="card"><h4>Línguas estrangeiras(Inglês) </h4><p>FISK</p></div>
+
+</div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos">
+<h2 class="section-title">Serviços</h2>
+<div class="card-grid">
+<div class="card"><h3>Suporte Técnico</h3><p>Manutenção, formatação e solução de problemas.</p></div>
+<div class="card"><h3>Desenvolvimento Web</h3><p>Criação de sites modernos em HTML e CSS.</p></div>
+<div class="card"><h3>Análise de Dados</h3><p>Python, IA e BI aplicados.</p></div>
+<div class="card"><h3>Gestão de Estoque</h3><p>Experiência em almoxarifado e organização.</p></div>
+</div>
+</section>
+
+
+<!-- HABILIDADES -->
+<section id="habilidades">
+<h2 class="section-title">Habilidades</h2>
+<div class="card-grid">
+<div class="card"><h3>Proatividade</h3></div>
+<div class="card"><h3>Boa Comunicação</h3></div>
+<div class="card"><h3>Organização</h3></div>
+<div class="card"><h3>Eficiência</h3></div>
+<div class="card"><h3>Trabalho em Equipe</h3></div>
+</div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+<h2 class="section-title">Contato</h2>
+<div class="card" style="max-width: 420px;">
+<p><strong>Telefone:</strong> (11) 98853-1053</p>
+<p><strong>Email:</strong> eduardofelisbertorezendedossan@gmail.com</p>
+<p><strong>GitHub:</strong> github.com/SeuUsuario</p>
+<p><strong>LinkedIn:</strong> linkedin.com/in/seulink</p>
+</div>
+</section>
+
+</div>
+
+<footer>
+© 2025 - Desenvolvido por Eduardo Felisberto
+</footer>
+
+<button id="themeToggle"
+  style="position:fixed; bottom:20px; right:20px; padding:12px 18px; background:#444; color:white; border:none; border-radius:10px; cursor:pointer; z-index:2000; font-size:1.1rem; display:flex; align-items:center; gap:8px; transition:0.3s;">
+  <span id="themeIcon">🌙</span>
+  <span style="margin-left:6px;">Tema</span>
+</button>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('themeToggle');
+    const icon = document.getElementById('themeIcon');
+    if (!btn || !icon) return; // evita erros se não existir
+
+    // Função para aplicar tema 
+    function aplicarTema(isDark) {
+      if (isDark) {
+        document.documentElement.style.setProperty('--bg', '#111');
+        document.documentElement.style.setProperty('--bg-card', '#1a1a1a');
+        document.documentElement.style.setProperty('--text', '#eaeaea');
+        document.documentElement.style.setProperty('--subtext', '#b5b5b5');
+        document.documentElement.style.setProperty('--accent', '#444');
+        document.documentElement.style.setProperty('--accent-hover', '#666');
+        btn.style.background = '#444';
+        btn.style.color = 'white';
+        icon.textContent = '🌙';
+      } else {
+        document.documentElement.style.setProperty('--bg', '#f5f5f5');
+        document.documentElement.style.setProperty('--bg-card', '#ffffff');
+        document.documentElement.style.setProperty('--text', '#222');
+        document.documentElement.style.setProperty('--subtext', '#555');
+        document.documentElement.style.setProperty('--accent', '#ccc');
+        document.documentElement.style.setProperty('--accent-hover', '#999');
+        btn.style.background = '#ddd';
+        btn.style.color = '#000';
+        icon.textContent = '☀️';
+      }
+    }
+
+    const saved = localStorage.getItem('prefersDark');
+    let dark = saved === null ? true : (saved === 'true');
+
+    // Aplica tema inicial
+    aplicarTema(dark);
+
+    // Evento do botão
+    btn.addEventListener('click', () => {
+      dark = !dark;
+      aplicarTema(dark);
+      localStorage.setItem('prefersDark', String(dark));
+    });
+  });
+</script>
+
+</body>
+</html>
